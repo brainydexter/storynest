@@ -1,5 +1,22 @@
 {
   "series": {
+    "baloney-and-friends": {
+      "aliases": [],
+      "author": "Greg Pizzoli",
+      "cover": {
+        "alt": "Baloney & Friends, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781368054546-L.jpg"
+      },
+      "display_name": "Baloney & Friends",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Greg Pizzoli",
+      "short_name": "Baloney & Friends"
+    },
     "earl-and-worm": {
       "aliases": [
         "Earl and Worm"
