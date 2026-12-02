@@ -17,9 +17,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Greg Pizzoli",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Earl & Worm"
     },
     "fairy-scout-friends": {
@@ -37,9 +34,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Mag Takac",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Fairy Scout Friends"
     },
     "fitz-and-cleo": {
@@ -57,9 +51,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Heather Fox",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Fitz and Cleo"
     },
     "ivy-and-bean": {
@@ -79,9 +70,6 @@
         "wikidata_qid": "Q16254971"
       },
       "illustrator": "Sophie Blackall",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Ivy & Bean"
     },
     "owl-diaries": {
@@ -99,9 +87,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Rebecca Elliott",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Owl Diaries"
     },
     "princess-in-black": {
@@ -119,9 +104,6 @@
         "wikidata_qid": "Q137715689"
       },
       "illustrator": "LeUyen Pham",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Princess in Black"
     },
     "ratnip": {
@@ -139,9 +121,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Allison Steinfeld",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Ratnip"
     },
     "sophie-mouse": {
@@ -161,9 +140,6 @@
         "wikidata_qid": "Q134692052"
       },
       "illustrator": "Jennifer A. Bell",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Sophie Mouse"
     },
     "super-villains-in-training": {
@@ -180,10 +156,7 @@
         "openlibrary_series_key": null,
         "wikidata_qid": null
       },
-      "illustrator": "Estrela Lourenço",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
+      "illustrator": "Estrela Louren\u00e7o",
       "short_name": "Super Villains in Training"
     },
     "zog": {
@@ -201,9 +174,6 @@
         "wikidata_qid": null
       },
       "illustrator": "Axel Scheffler",
-      "loved": true,
-      "loved_at": "2026-12-01",
-      "loved_by": "Eva",
       "short_name": "Zog"
     }
   },
