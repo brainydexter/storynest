@@ -89,6 +89,23 @@
       "illustrator": "Sophie Blackall",
       "short_name": "Ivy & Bean"
     },
+    "mercy-watson": {
+      "aliases": [],
+      "author": "Kate DiCamillo",
+      "cover": {
+        "alt": "Mercy Watson, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780763645045-L.jpg"
+      },
+      "display_name": "Mercy Watson",
+      "external_ids": {
+        "goodreads_series_id": 51335,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q6818806"
+      },
+      "illustrator": "Chris Van Dusen",
+      "short_name": "Mercy Watson"
+    },
     "owl-diaries": {
       "aliases": [],
       "author": "Rebecca Elliott",
