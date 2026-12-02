@@ -17,6 +17,23 @@
       "illustrator": "Greg Pizzoli",
       "short_name": "Baloney & Friends"
     },
+    "diary-of-an-ice-princess": {
+      "aliases": [],
+      "author": "Christina Soontornvat",
+      "cover": {
+        "alt": "Diary of an Ice Princess, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781338353938-L.jpg"
+      },
+      "display_name": "Diary of an Ice Princess",
+      "external_ids": {
+        "goodreads_series_id": 268090,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Barbara Szepesi Szucs",
+      "short_name": "Diary of an Ice Princess"
+    },
     "earl-and-worm": {
       "aliases": [
         "Earl and Worm"
@@ -241,7 +258,7 @@
         "openlibrary_series_key": null,
         "wikidata_qid": null
       },
-      "illustrator": "Estrela Louren\u00e7o",
+      "illustrator": "Estrela Lourenço",
       "short_name": "Super Villains in Training"
     },
     "tales-from-mercy-watson-s-deckawoo-drive": {
