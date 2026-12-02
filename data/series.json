@@ -1,0 +1,212 @@
+{
+  "series": {
+    "earl-and-worm": {
+      "aliases": [
+        "Earl and Worm"
+      ],
+      "author": "Greg Pizzoli",
+      "cover": {
+        "alt": "Earl & Worm, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": null
+      },
+      "display_name": "Earl & Worm",
+      "external_ids": {
+        "goodreads_series_id": 419208,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Greg Pizzoli",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Earl & Worm"
+    },
+    "fairy-scout-friends": {
+      "aliases": [],
+      "author": "Hannah Fay",
+      "cover": {
+        "alt": "Fairy Scout Friends, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": null
+      },
+      "display_name": "Fairy Scout Friends",
+      "external_ids": {
+        "goodreads_series_id": 449017,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Mag Takac",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Fairy Scout Friends"
+    },
+    "fitz-and-cleo": {
+      "aliases": [],
+      "author": "Jonathan Stutzman",
+      "cover": {
+        "alt": "Fitz and Cleo, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781250832641-L.jpg"
+      },
+      "display_name": "Fitz and Cleo",
+      "external_ids": {
+        "goodreads_series_id": 316975,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Heather Fox",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Fitz and Cleo"
+    },
+    "ivy-and-bean": {
+      "aliases": [
+        "Ivy and Bean"
+      ],
+      "author": "Annie Barrows",
+      "cover": {
+        "alt": "Ivy & Bean, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780811849036-L.jpg"
+      },
+      "display_name": "Ivy & Bean",
+      "external_ids": {
+        "goodreads_series_id": 54411,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q16254971"
+      },
+      "illustrator": "Sophie Blackall",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Ivy & Bean"
+    },
+    "owl-diaries": {
+      "aliases": [],
+      "author": "Rebecca Elliott",
+      "cover": {
+        "alt": "Owl Diaries, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780545683630-L.jpg"
+      },
+      "display_name": "Owl Diaries",
+      "external_ids": {
+        "goodreads_series_id": 155408,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Rebecca Elliott",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Owl Diaries"
+    },
+    "princess-in-black": {
+      "aliases": [],
+      "author": "Shannon Hale & Dean Hale",
+      "cover": {
+        "alt": "Princess in Black, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780763665104-L.jpg"
+      },
+      "display_name": "Princess in Black",
+      "external_ids": {
+        "goodreads_series_id": 138694,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q137715689"
+      },
+      "illustrator": "LeUyen Pham",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Princess in Black"
+    },
+    "ratnip": {
+      "aliases": [],
+      "author": "Cam Higgins",
+      "cover": {
+        "alt": "Ratnip, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781665963466-L.jpg"
+      },
+      "display_name": "Ratnip",
+      "external_ids": {
+        "goodreads_series_id": 416558,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Allison Steinfeld",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Ratnip"
+    },
+    "sophie-mouse": {
+      "aliases": [
+        "Sophie Mouse"
+      ],
+      "author": "Poppy Green",
+      "cover": {
+        "alt": "The Adventures of Sophie Mouse, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781481428323-L.jpg"
+      },
+      "display_name": "The Adventures of Sophie Mouse",
+      "external_ids": {
+        "goodreads_series_id": 161153,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q134692052"
+      },
+      "illustrator": "Jennifer A. Bell",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Sophie Mouse"
+    },
+    "super-villains-in-training": {
+      "aliases": [],
+      "author": "Kailei Pew",
+      "cover": {
+        "alt": "Super Villains in Training, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": null
+      },
+      "display_name": "Super Villains in Training",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Estrela Lourenço",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Super Villains in Training"
+    },
+    "zog": {
+      "aliases": [],
+      "author": "Julia Donaldson",
+      "cover": {
+        "alt": "Zog, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781407170763-L.jpg"
+      },
+      "display_name": "Zog",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Axel Scheffler",
+      "loved": true,
+      "loved_at": "2026-12-01",
+      "loved_by": "Eva",
+      "short_name": "Zog"
+    }
+  },
+  "updated_at": "2026-12-01",
+  "version": 1
+}
