@@ -1,5 +1,22 @@
 {
   "series": {
+    "dragon-masters": {
+      "aliases": [],
+      "author": "Tracey West",
+      "cover": {
+        "alt": "Dragon Masters, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780545646239-L.jpg"
+      },
+      "display_name": "Dragon Masters",
+      "external_ids": {
+        "goodreads_series_id": 400509,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Graham Howells",
+      "short_name": "Dragon Masters"
+    },
     "earl-and-worm": {
       "aliases": [
         "Earl and Worm"
