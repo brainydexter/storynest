@@ -36,6 +36,23 @@
       "illustrator": "Greg Pizzoli",
       "short_name": "Earl & Worm"
     },
+    "elephant-and-piggie": {
+      "aliases": [],
+      "author": "Mo Willems",
+      "cover": {
+        "alt": "Elephant & Piggie, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781423102953-L.jpg"
+      },
+      "display_name": "Elephant & Piggie",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q5359383"
+      },
+      "illustrator": "Mo Willems",
+      "short_name": "Elephant & Piggie"
+    },
     "fairy-scout-friends": {
       "aliases": [],
       "author": "Hannah Fay",
