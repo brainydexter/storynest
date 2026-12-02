@@ -90,6 +90,23 @@
       "illustrator": "Mag Takac",
       "short_name": "Fairy Scout Friends"
     },
+    "fancy-nancy": {
+      "aliases": [],
+      "author": "Jane O'Connor",
+      "cover": {
+        "alt": "Fancy Nancy, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780060542092-L.jpg"
+      },
+      "display_name": "Fancy Nancy",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Robin Preiss Glasser",
+      "short_name": "Fancy Nancy"
+    },
     "fitz-and-cleo": {
       "aliases": [],
       "author": "Jonathan Stutzman",
