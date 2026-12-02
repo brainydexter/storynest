@@ -39,7 +39,7 @@
           "loved_at": "2026-12-01"
         },
         "zog": {
-          "loved": true,
+          "loved": false,
           "loved_at": "2026-12-01"
         }
       },
