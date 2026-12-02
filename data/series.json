@@ -193,6 +193,23 @@
       "illustrator": "Estrela Louren\u00e7o",
       "short_name": "Super Villains in Training"
     },
+    "tales-from-mercy-watson-s-deckawoo-drive": {
+      "aliases": [],
+      "author": "Kate DiCamillo",
+      "cover": {
+        "alt": "Tales from Mercy Watson's Deckawoo Drive, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780763680121-L.jpg"
+      },
+      "display_name": "Tales from Mercy Watson's Deckawoo Drive",
+      "external_ids": {
+        "goodreads_series_id": 122218,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Chris Van Dusen",
+      "short_name": "Tales from Mercy Watson's Deckawoo Drive"
+    },
     "zog": {
       "aliases": [],
       "author": "Julia Donaldson",
