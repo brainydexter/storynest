@@ -157,6 +157,23 @@
       "illustrator": "Rebecca Elliott",
       "short_name": "Owl Diaries"
     },
+    "peppa-pig": {
+      "aliases": [],
+      "author": "Neville Astley",
+      "cover": {
+        "alt": "Peppa Pig, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": null
+      },
+      "display_name": "Peppa Pig",
+      "external_ids": {
+        "goodreads_series_id": 88754,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "Mark Baker",
+      "short_name": "Peppa Pig"
+    },
     "princess-in-black": {
       "aliases": [],
       "author": "Shannon Hale & Dean Hale",
