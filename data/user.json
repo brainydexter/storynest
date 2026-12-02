@@ -2,6 +2,10 @@
   "loves": [
     {
       "series": {
+        "diary-of-an-ice-princess": {
+          "status_at": "2026-12-01",
+          "tracking_status": "reading"
+        },
         "earl-and-worm": {
           "status_at": "2026-12-01",
           "tracking_status": "reading"
