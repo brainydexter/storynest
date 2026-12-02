@@ -215,6 +215,23 @@
       "illustrator": "Mark Baker",
       "short_name": "Peppa Pig"
     },
+    "pinkalicious": {
+      "aliases": [],
+      "author": "Victoria Kann",
+      "cover": {
+        "alt": "Pinkalicious, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780061944475-L.jpg"
+      },
+      "display_name": "Pinkalicious",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q20713912"
+      },
+      "illustrator": "Victoria Kann",
+      "short_name": "Pinkalicious"
+    },
     "princess-in-black": {
       "aliases": [],
       "author": "Shannon Hale & Dean Hale",
