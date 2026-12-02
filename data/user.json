@@ -3,44 +3,44 @@
     {
       "series": {
         "earl-and-worm": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "fairy-scout-friends": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "fitz-and-cleo": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "ivy-and-bean": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "owl-diaries": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "princess-in-black": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "ratnip": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "sophie-mouse": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "super-villains-in-training": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         },
         "zog": {
-          "loved": true,
-          "loved_at": "2026-12-01"
+          "status_at": "2026-12-01",
+          "tracking_status": "loved"
         }
       },
       "user": "Eva"
