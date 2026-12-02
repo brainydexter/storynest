@@ -2,10 +2,6 @@
   "loves": [
     {
       "series": {
-        "baloney-and-friends": {
-          "status_at": "2026-12-02",
-          "tracking_status": "reading"
-        },
         "earl-and-worm": {
           "status_at": "2026-12-01",
           "tracking_status": "reading"
@@ -24,6 +20,10 @@
         },
         "mercy-watson": {
           "status_at": "2026-12-01",
+          "tracking_status": "reading"
+        },
+        "narwhal-and-jelly": {
+          "status_at": "2026-12-02",
           "tracking_status": "reading"
         },
         "owl-diaries": {
