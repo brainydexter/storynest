@@ -6,6 +6,10 @@
           "status_at": "2026-12-01",
           "tracking_status": "reading"
         },
+        "elephant-and-piggie": {
+          "status_at": "2026-12-02",
+          "tracking_status": "reading"
+        },
         "fairy-scout-friends": {
           "status_at": "2026-12-01",
           "tracking_status": "reading"
@@ -40,10 +44,6 @@
         },
         "super-villains-in-training": {
           "status_at": "2026-12-01",
-          "tracking_status": "reading"
-        },
-        "tales-from-mercy-watson-s-deckawoo-drive": {
-          "status_at": "2026-12-02",
           "tracking_status": "reading"
         },
         "zog": {
