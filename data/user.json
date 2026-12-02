@@ -22,6 +22,10 @@
           "status_at": "2026-12-01",
           "tracking_status": "reading"
         },
+        "mercy-watson": {
+          "status_at": "2026-12-01",
+          "tracking_status": "reading"
+        },
         "owl-diaries": {
           "status_at": "2026-12-01",
           "tracking_status": "loved"
