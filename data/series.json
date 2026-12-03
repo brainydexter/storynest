@@ -330,6 +330,24 @@
       "illustrator": "Chris Van Dusen",
       "short_name": "Tales from Mercy Watson's Deckawoo Drive"
     },
+    "the-adventures-of-otto": {
+      "aliases": [],
+      "author": "David Milgrim",
+      "cover": {
+        "alt": "The Adventures of Otto, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9780689844164-L.jpg"
+      },
+      "description": "Otto, a friendly robot who crash-landed on Earth, has simple, funny adventures with his animal friends Pip, Pop, and Peanut. These Pre-Level 1 Ready-to-Read books use just a few repeated words, making them ideal first readers for ages 3–5.",
+      "display_name": "The Adventures of Otto",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": null
+      },
+      "illustrator": "David Milgrim",
+      "short_name": "The Adventures of Otto"
+    },
     "zog": {
       "aliases": [],
       "author": "Julia Donaldson",
@@ -349,6 +367,6 @@
       "short_name": "Zog"
     }
   },
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "version": 1
 }
