@@ -56,6 +56,15 @@
         }
       },
       "user": "Eva"
+    },
+    {
+      "series": {
+        "the-adventures-of-otto": {
+          "status_at": "2026-12-02",
+          "tracking_status": "reading"
+        }
+      },
+      "user": "Thea"
     }
   ],
   "updated_at": "2026-12-02",
