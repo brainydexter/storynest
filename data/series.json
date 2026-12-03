@@ -330,23 +330,23 @@
       "illustrator": "Chris Van Dusen",
       "short_name": "Tales from Mercy Watson's Deckawoo Drive"
     },
-    "the-adventures-of-otto": {
+    "the-adventures-of-zip": {
       "aliases": [],
       "author": "David Milgrim",
       "cover": {
-        "alt": "The Adventures of Otto, Book 1 cover",
+        "alt": "The Adventures of Zip, Book 1 cover",
         "source": "Book 1 cover",
-        "url": "https://covers.openlibrary.org/b/isbn/9780689844164-L.jpg"
+        "url": "https://covers.openlibrary.org/b/isbn/9781534411005-L.jpg"
       },
-      "description": "Otto, a friendly robot who crash-landed on Earth, has simple, funny adventures with his animal friends Pip, Pop, and Peanut. These Pre-Level 1 Ready-to-Read books use just a few repeated words, making them ideal first readers for ages 3–5.",
-      "display_name": "The Adventures of Otto",
+      "description": "Zip, an unlucky little magician from outer space, and his friends star in short, funny Ready-to-Go! early readers with no more than about 100 words each. A next step after The Adventures of Otto, for children who have learned the alphabet and are ready to start reading.",
+      "display_name": "The Adventures of Zip",
       "external_ids": {
         "goodreads_series_id": null,
         "openlibrary_series_key": null,
         "wikidata_qid": null
       },
       "illustrator": "David Milgrim",
-      "short_name": "The Adventures of Otto"
+      "short_name": "The Adventures of Zip"
     },
     "zog": {
       "aliases": [],
