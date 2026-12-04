@@ -43,8 +43,8 @@
           "tracking_status": "reading"
         },
         "sophie-mouse": {
-          "status_at": "2026-12-01",
-          "tracking_status": "reading"
+          "status_at": "2026-12-03",
+          "tracking_status": "loved"
         },
         "super-villains-in-training": {
           "status_at": "2026-12-01",
@@ -67,6 +67,6 @@
       "user": "Thea"
     }
   ],
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "version": 2
 }
