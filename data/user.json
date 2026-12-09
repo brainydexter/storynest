@@ -7,8 +7,8 @@
           "tracking_status": "reading"
         },
         "diary-of-an-ice-princess": {
-          "status_at": "2026-12-04",
-          "tracking_status": "reading"
+          "status_at": "2026-12-09",
+          "tracking_status": "loved"
         },
         "earl-and-worm": {
           "status_at": "2026-12-01",
@@ -71,6 +71,6 @@
       "user": "Thea"
     }
   ],
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-09",
   "version": 2
 }
