@@ -36,6 +36,24 @@
       "illustrator": "Barbara Szepesi Szucs",
       "short_name": "Diary of an Ice Princess"
     },
+    "dragon-girls": {
+      "aliases": [],
+      "author": "Maddy Mara",
+      "cover": {
+        "alt": "Dragon Girls, Book 1 cover",
+        "source": "Book 1 cover",
+        "url": "https://covers.openlibrary.org/b/isbn/9781338680638-L.jpg"
+      },
+      "description": "Early chapter-book series about girls who transform into dragons to protect the Magic Forest, each book spotlighting a different Dragon Girl. Suits early readers ages about 6-8 who like sparkly fantasy adventures.",
+      "display_name": "Dragon Girls",
+      "external_ids": {
+        "goodreads_series_id": null,
+        "openlibrary_series_key": null,
+        "wikidata_qid": "Q118111289"
+      },
+      "illustrator": "Thais Damião",
+      "short_name": "Dragon Girls"
+    },
     "earl-and-worm": {
       "aliases": [
         "Earl and Worm"
@@ -385,6 +403,6 @@
       "short_name": "Zog"
     }
   },
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-17",
   "version": 1
 }
