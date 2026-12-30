@@ -15,8 +15,8 @@
           "tracking_status": "reading"
         },
         "earl-and-worm": {
-          "status_at": "2026-12-01",
-          "tracking_status": "reading"
+          "status_at": "2026-12-29",
+          "tracking_status": "loved"
         },
         "fairy-scout-friends": {
           "status_at": "2026-12-01",
@@ -71,6 +71,6 @@
       "user": "Thea"
     }
   ],
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-29",
   "version": 2
 }
